@@ -1,0 +1,36 @@
+[
+	{
+		"id": "c6b7d29c-8f9a-4c2d-9b5a-1e3f5a7b9c01",
+		"category": "Inventions",
+		"sub_tags": ["GPS", "Navigation", "Space", "Black History"],
+		"common_myth": "Modern satellite navigation and GPS mapping systems were exclusively designed by male aerospace engineers in the late 20th century.",
+		"empirical_fact": "Gladys West, an American mathematician, programmed the precise geographical calculations and satellite modeling of the Earth's geoid during her 42-year career at the Naval Surface Warfare Center, directly creating the foundational calculations that made modern GPS possible.",
+		"citations": [
+			{
+				"title": "National Museum of the United States Air Force - Gladys West Profile",
+				"url": "https://www.nationalmuseum.af.mil/Upcoming/Photos/igphoto/2002073995/"
+			},
+			{
+				"title": "US Air Force Space and Missile Pioneers Hall of Fame Induction",
+				"url": "https://www.afspc.af.mil/News/Article-Display/Article/1707442/math-pioneers-advancements-pave-way-for-modern-gps/"
+			}
+		]
+	},
+	{
+		"id": "e4f8a17d-2b3c-4d5e-8f9a-0b1c2d3e4f5a",
+		"category": "Inventions",
+		"sub_tags": ["Wireless", "Wi-Fi", "Bluetooth", "Women in STEM"],
+		"common_myth": "Wireless technology (like Wi-Fi and Bluetooth) was strictly developed by military agencies without female technical contributions.",
+		"empirical_fact": "Hedy Lamarr co-invented a secret communication system using frequency-hopping spread spectrum technology during World War II. Her patented invention served as the direct mathematical and logical blueprint for modern spread-spectrum wireless communications, including Wi-Fi, Bluetooth, and CDMA.",
+		"citations": [
+			{
+				"title": "US Patent No. 2,292,387 - Secret Communication System",
+				"url": "https://patents.google.com/patent/US2292387A/en"
+			},
+			{
+				"title": "American Physical Society Physics History - Lamarr's Frequency Hopping",
+				"url": "https://www.aps.org/publications/apsnews/201106/physicshistory.cfm"
+			}
+		]
+	}
+]

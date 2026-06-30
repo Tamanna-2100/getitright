@@ -1,0 +1,14 @@
+{
+  "name": "getitright",
+  "version": "1.0.0",
+  "description": "An open, tamper-proof, verified facts database.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node scripts/validator.js"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18"
+  }
+}
