@@ -1,0 +1,10 @@
+{
+  "jobs": {
+    "openalex-daily": {
+      "lastRunAt": "2026-07-23T14:14:33.659Z",
+      "lastStatus": "failed",
+      "lastDurationMs": 1103,
+      "lastExitCode": 1
+    }
+  }
+}

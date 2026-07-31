@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GetItRight Facts</title>
+    <style>
+      :root {
+        --bg: #f4f7fb;
+        --surface: #ffffff;
+        --text: #152033;
+        --muted: #5a6476;
+        --accent: #0a7f5a;
+        --border: #d9e1ee;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Avenir Next", "Segoe UI", sans-serif;
+        color: var(--text);
+        background: radial-gradient(circle at top right, #d7f5ea, transparent 40%), var(--bg);
+      }
+
+      .wrap {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 24px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(1.8rem, 2vw + 1rem, 2.6rem);
+      }
+
+      .subtitle {
+        margin-top: 8px;
+        color: var(--muted);
+      }
+
+      .grid {
+        margin-top: 24px;
+        display: grid;
+        gap: 16px;
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 16px;
+        box-shadow: 0 12px 30px rgba(15, 26, 45, 0.08);
+      }
+
+      .meta {
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      .myth {
+        margin-top: 12px;
+      }
+
+      .fact {
+        margin-top: 10px;
+      }
+
+      .myth strong {
+        color: #a61f3d;
+      }
+
+      .fact strong {
+        color: var(--accent);
+      }
+
+      ul {
+        padding-left: 20px;
+      }
+
+      a {
+        color: #1258cc;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>GetItRight Verified Facts</h1>
+      <p class="subtitle">Local preview of the curated fact database.</p>
+      <section id="cards" class="grid"></section>
+    </main>
+
+    <script>
+      async function loadFacts() {
+        const root = document.getElementById('cards');
+        try {
+          const res = await fetch('./data/facts.json');
+          const facts = await res.json();
+
+          if (!Array.isArray(facts) || facts.length === 0) {
+            root.innerHTML = '<div class="card">No fact cards found.</div>';
+            return;
+          }
+
+          root.innerHTML = facts
+            .map((fact) => {
+              const tags = Array.isArray(fact.sub_tags) ? fact.sub_tags.join(', ') : '';
+              const citations = Array.isArray(fact.citations)
+                ? fact.citations
+                    .map((c) => `<li><a href="${c.url}" target="_blank" rel="noreferrer">${c.title}</a></li>`)
+                    .join('')
+                : '';
+
+              return `
+                <article class="card">
+                  <div class="meta"><strong>${fact.category || 'Uncategorized'}</strong> • ${tags}</div>
+                  <p class="myth"><strong>Myth:</strong> ${fact.common_myth || ''}</p>
+                  <p class="fact"><strong>Empirical fact:</strong> ${fact.empirical_fact || ''}</p>
+                  <h3>Citations</h3>
+                  <ul>${citations}</ul>
+                </article>
+              `;
+            })
+            .join('');
+        } catch (error) {
+          root.innerHTML = `<div class="card">Failed to load facts: ${error.message}</div>`;
+        }
+      }
+
+      loadFacts();
+    </script>
+  </body>
+</html>

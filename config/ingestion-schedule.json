@@ -1,0 +1,34 @@
+{
+  "defaults": {
+    "target": "postgres",
+    "limit": 200,
+    "noDelay": true,
+    "maxRetries": 1
+  },
+  "jobs": [
+    {
+      "id": "openalex-daily",
+      "enabled": true,
+      "sources": ["openalex"],
+      "intervalHours": 24,
+      "limit": 250,
+      "target": "postgres"
+    },
+    {
+      "id": "wikipedia-biography-weekly",
+      "enabled": true,
+      "sources": ["wikipedia"],
+      "intervalHours": 168,
+      "limit": 200,
+      "target": "postgres"
+    },
+    {
+      "id": "worldbank-weekly",
+      "enabled": true,
+      "sources": ["worldbank"],
+      "intervalHours": 168,
+      "limit": 200,
+      "target": "postgres"
+    }
+  ]
+}

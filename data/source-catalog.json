@@ -1,0 +1,44 @@
+[
+  {
+    "name": "World Bank Gender Data Portal",
+    "category": "Socio-Economic and Policy Statistics",
+    "description": "Sex-disaggregated indicators covering labor participation, literacy, maternal health, and economic ownership.",
+    "access": "REST API with source=14",
+    "url": "https://api.worldbank.org/v2"
+  },
+  {
+    "name": "UN Women Data Repository",
+    "category": "Socio-Economic and Policy Statistics",
+    "description": "United Nations gender equality and SDG data compiled through official statistical programs.",
+    "access": "CSV/JSON data services",
+    "url": "https://data.unwomen.org/"
+  },
+  {
+    "name": "Smithsonian Open Access API",
+    "category": "Lost History and Marginalized Inventors",
+    "description": "Curated museum and archival records, including projects focused on women in science and innovation.",
+    "access": "Developer API",
+    "url": "https://www.si.edu/openaccess"
+  },
+  {
+    "name": "Wikidata SPARQL Endpoint",
+    "category": "Lost History and Marginalized Inventors",
+    "description": "Structured entity graph with citation-backed links between people, inventions, and institutions.",
+    "access": "SPARQL endpoint",
+    "url": "https://query.wikidata.org/"
+  },
+  {
+    "name": "OpenAlex API",
+    "category": "Live Academic Research and Citations",
+    "description": "Open catalog of scholarly works, authors, institutions, and open access research.",
+    "access": "REST API",
+    "url": "https://api.openalex.org/"
+  },
+  {
+    "name": "Crossref REST API",
+    "category": "Live Academic Research and Citations",
+    "description": "Official DOI metadata registry for academic publishing and citation resolution.",
+    "access": "REST API",
+    "url": "https://api.crossref.org/"
+  }
+]
